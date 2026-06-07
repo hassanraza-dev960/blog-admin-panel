@@ -1,7 +1,15 @@
+you are supposed to be an experieced full stack web developer
+your task is to deeply study the given schema for the admin panel below and have to develop the whole dashboard using React, Node.js, and plain CSS for the UI. 
+where the files will be named with the extensions of .jsx and .css and ensure that the backend API is built using Express.
+
+schema:
+
 ## Admin Panel (Desktop View Dashboard)
 
 The admin panel is designed for desktop screens and features a split-screen layout where the left section occupies **20% of the screen width** 
 and serves as the main navigation sidebar.
+
+------------------------------------------------------------------------------
 
 ### Left Navigation Sidebar (20% Width)
 
@@ -16,6 +24,8 @@ Clicking this logo opens the client-facing user panel in a **new browser tab**.
 * **Category**
 * **My Posts**
 	
+* Sticky Behavior: This sidebar section is sticky, meaning it will remain fixed in its position and will not move during page scroll.
+
 ------------------------------------------------------------------------------
 
 ## Dashboard Tab
@@ -96,7 +106,7 @@ The table includes the following column headers:
 * **Article's Title**
 * **Article's Category**
 * **Published Date**
-
+* **action (edit/delete)
 ------------------------------------------------------------------------------
 
 ## Tech Stack Overview
@@ -138,5 +148,6 @@ styling:
 * **High-Contrast Dark Mode:** Utilizing pure black (`#000000`) alongside a slightly lighter midnight blue (`#0B0F19`) for the cards creates excellent visual hierarchy and depth without making the site look flat.
 * **Futuristic Energy:** The combination of vibrant indigos and purples instantly signals "AI, cutting-edge tech, and innovation" to the user.
 * **Readability Balance:** Instead of using pure white for body text—which can cause eye strain on pitch-black backgrounds—the site masterfully uses a softer silver-gray (`#9CA3AF`) for body text, reserving pure white strictly for headers.
+
 
 
